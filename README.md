@@ -1,40 +1,46 @@
 # CATRAZ
 
-CATRAZ is an AI-native security layer for Web3 wallet protection.
-It sits between dApps and wallets to intercept transactions, analyze risk, and warn or block malicious activity.
+CATRAZ is designed as an AI-native security layer for Web3 wallet protection. It aims to sit between dApps and wallets to intercept transactions, analyze risk, and warn or block malicious activity.
+
+**Start here:** Read the [draft whitepaper](whitepaper.md) and [architecture](docs/architecture.md). The project is undergoing a documentation reset; the Phase 1 MVP is a target flow, not a claim of production readiness.
+
+<br />
 
 ## Repositories
 
-This repo is the documentation hub. The system is split into four independent repositories:
+This repository is the documentation hub. The planned system is split into four independent repositories:
 
-- Catraz (this repo): documentation source of truth
-- Catraz-guardian: browser extension (Guardian)
-- Catraz-risk-engine: risk scoring API (Risk Engine)
-- Catraz-protocol: smart contracts (Vault + Policy Engine)
+- [Catraz](https://github.com/hkalbertkim/Catraz): documentation source of truth
+- [Catraz-guardian](https://github.com/hkalbertkim/Catraz-guardian): browser extension (Guardian)
+- [Catraz-risk-engine](https://github.com/hkalbertkim/Catraz-risk-engine): risk scoring API (Risk Engine)
+- [Catraz-protocol](https://github.com/hkalbertkim/Catraz-protocol): smart contracts (Vault + Policy Engine)
 
-## Core Architecture
+<br />
 
-User -> dApp -> Guardian -> Risk Engine -> Wallet -> Blockchain
+## Core architecture
 
-Phase1 MVP target flow:
-MetaMask transaction -> Guardian intercept -> Risk Engine decision -> warning popup
+User → dApp → Guardian → Risk Engine → Wallet → Blockchain
 
-## Documentation Index
+Phase 1 MVP target flow:
 
-- whitepaper.md
-- docs/architecture.md
-- docs/risk_engine_spec.md
-- docs/vault_wallet_spec.md
-- docs/tokenomics_future.md
+MetaMask transaction → Guardian intercept → Risk Engine decision → warning popup
 
-Additional v2 docs (to be created next):
-- docs/mvp_build_plan.md
-- docs/repo_structure.md
-- docs/reset_runbook.md
-- docs/security_philosophy.md
+<br />
+
+## Documentation index
+
+- [Whitepaper](whitepaper.md)
+- [Architecture](docs/architecture.md)
+- [Risk Engine specification](docs/risk_engine_spec.md)
+- [Vault Smart Wallet specification](docs/vault_wallet_spec.md)
+- [Future tokenomics](docs/tokenomics_future.md)
+- [MVP build plan](docs/mvp_build_plan.md)
+- [Repository structure](docs/repo_structure.md)
+- [Reset runbook](docs/reset_runbook.md)
+- [Security philosophy](docs/security_philosophy.md)
+
+<br />
 
 ## Status
 
-Documentation-only reset is in progress.
-All v2 docs are being rebuilt from a single source of truth (whitepaper.md) and consolidated under docs/.
-
+Documentation-only reset is in progress. The v2 documents are being rebuilt from the [whitepaper](whitepaper.md) and consolidated under [docs/](docs/).
