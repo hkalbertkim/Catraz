@@ -67,7 +67,7 @@ Because Catraz is security infrastructure:
 
 - Required directories and core docs still exist.
 - `README.md` reflects current ecosystem positioning.
-- Changes are consistent with `docs/whitepaper.md` or intentionally documented as evolution.
+- Changes are consistent with `whitepaper.md` or intentionally documented as evolution.
 - References to `Catraz-guardian`, `Catraz-protocol`, and `Catraz-risk-engine` are accurate.
 
 ## Writing and GitHub documentation
